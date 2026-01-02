@@ -1,16 +1,19 @@
-## Hi there 👋
+## Hi, there 
 
-<!--
-**elysium306/elysium306** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior SDET / Automation Engineer with experience across
+web, mobile, CI/CD, and cloud-native testing.
 
-Here are some ideas to get you started:
+### Focus Areas
+- Test automation (Playwright, Selenium, Appium)
+- CI/CD pipelines (GitHub Actions, Jenkins)
+- Cloud & backend testing (AWS, serverless, APIs)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Certifications
+- AWS Cloud Practitioner
+- ISTQB
+- Certified Scrum Master (CSM)
+- SAFe Scrum Master (SSM)
+
+### Currently Working On
+- AWS Developer Associate (DVA)
+- Cloud-integrated testing and CI/CD automation
